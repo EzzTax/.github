@@ -1,5 +1,7 @@
 # EzzTax
 
+# PLEASE REMEMBER THAT THE VISION OF THIS APP IS SUBJECT TO CHANGE. AS OF RIGHT NOW, OUR TOP PRIORITY IS CREATING THE VECTOR DB AND OPTIMIZING THE SEARCH ENGINE, SO THAT IT'S GONNA BE EASIER FOR US TO TEST IT ON SOMEONE AND GET EXACTLY WHAT THEY WANT TO DO WITH THIS VECTORIZED TAX DOCS.
+
 **AI-powered tax regulation resolver for Indonesian tax professionals.**
 
 EzzTax answers complex tax case questions by reasoning over the full hierarchy of DJP regulations — PMK, PER, SE, KEP — with inline citations and real-time validity status for every rule referenced.
